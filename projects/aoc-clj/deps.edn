@@ -25,7 +25,8 @@
         poly/year-2022       {:local/root "../../components/year-2022"}
         poly/year-2023       {:local/root "../../components/year-2023"}
         poly/year-2024       {:local/root "../../components/year-2024"}
-        poly/year-2025       {:local/root "../../components/year-2025"}}
+        poly/year-2025       {:local/root "../../components/year-2025"}
+        poly/year-2026       {:local/root "../../components/year-2026"}}
 
  :aliases {:test {:extra-paths []
                   :extra-deps  {}}}}

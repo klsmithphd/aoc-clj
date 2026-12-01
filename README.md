@@ -104,7 +104,7 @@ incremental runs complete quickly; the first run after a fresh clone has no
 tag and runs everything via the CI fallback.
 
 # License
-Copyright &copy; 2025 Ken Smith
+Copyright &copy; 2026 Ken Smith
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.

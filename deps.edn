@@ -22,7 +22,8 @@
                        "components/year-2022/test"
                        "components/year-2023/test"
                        "components/year-2024/test"
-                       "components/year-2025/test"]
+                       "components/year-2025/test"
+                       "components/year-2026/test"]
          :extra-deps  {org.clojure/clojure {:mvn/version "1.12.4"}
                        criterium/criterium  {:mvn/version "0.4.6"}
                        poly/cli             {:local/root "bases/cli"}
@@ -48,7 +49,8 @@
                        poly/year-2022       {:local/root "components/year-2022"}
                        poly/year-2023       {:local/root "components/year-2023"}
                        poly/year-2024       {:local/root "components/year-2024"}
-                       poly/year-2025       {:local/root "components/year-2025"}}}
+                       poly/year-2025       {:local/root "components/year-2025"}
+                       poly/year-2026       {:local/root "components/year-2026"}}}
 
   :test {:extra-paths []
          :extra-deps  {poly/util       {:local/root "components/util"}
@@ -73,7 +75,8 @@
                        poly/year-2022  {:local/root "components/year-2022"}
                        poly/year-2023  {:local/root "components/year-2023"}
                        poly/year-2024  {:local/root "components/year-2024"}
-                       poly/year-2025  {:local/root "components/year-2025"}}}
+                       poly/year-2025  {:local/root "components/year-2025"}
+                       poly/year-2026  {:local/root "components/year-2026"}}}
 
   :aoc  {:extra-deps {poly/aoc-clj {:local/root "projects/aoc-clj"}}
          :main-opts  ["-m" "aoc-clj.cli.core"]}
