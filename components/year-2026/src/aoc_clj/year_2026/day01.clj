@@ -20,17 +20,24 @@
        (take 3)
        (map first)))
 
-(defn most-frequent-3-id-product
+(defn least-frequent-3-ids
   [ids]
   (->> ids
-       most-frequent-3-ids
-       (reduce *)))
+       id-frequencies
+       (take-last 3)
+       (map first)))
+
+(defn product
+  [coll]
+  (reduce * coll))
 
 ;; Puzzle solutions
 (defn part1
+  "What do you get if you multiply together the three IDs which appear most often?"
   [ids]
-  (most-frequent-3-id-product ids))
+  (product (most-frequent-3-ids ids)))
 
 (defn part2
-  [_]
-  :not-implemented)
+  "What do you get if you multiply together the three IDs which appear least often?"
+  [ids]
+  (product (least-frequent-3-ids ids)))

@@ -37,9 +37,17 @@
   (testing "Returns the 3 most frequently occurring ids"
     (is (= [57 43 76] (d01/most-frequent-3-ids d01-s01)))))
 
+(deftest least-frequent-3-ids-test
+  (testing "Returns the 3 least frequently occurring ids"
+    (is (= [78 45 55] (d01/least-frequent-3-ids d01-s01)))))
+
 (deftest most-frequent-3-id-product-test
   (testing "Returns the product of the 3 most frequently occurring ids"
-    (is (= 186276 (d01/most-frequent-3-id-product d01-s01)))))
+    (is (= 186276 (d01/product (d01/most-frequent-3-ids d01-s01))))))
+
+(deftest least-frequent-3-id-product-test
+  (testing "Returns the product of the 3 least frequently occurring ids"
+    (is (= 193050 (d01/product (d01/least-frequent-3-ids d01-s01))))))
 
 (def day01-input (u/parse-puzzle-input d01/parse 2026 1))
 
@@ -49,4 +57,4 @@
 
 (deftest part2-test
   (testing "Reproduces the answer for day01, part2"
-    (is (= :not-implemented (d01/part2 day01-input)))))
+    (is (= 449414595 (d01/part2 day01-input)))))
