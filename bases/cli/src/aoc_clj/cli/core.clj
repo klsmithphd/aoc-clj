@@ -13,7 +13,8 @@
             [aoc-clj.year-2022.interface :as y2022]
             [aoc-clj.year-2023.interface :as y2023]
             [aoc-clj.year-2024.interface :as y2024]
-            [aoc-clj.year-2025.interface :as y2025]))
+            [aoc-clj.year-2025.interface :as y2025]
+            [aoc-clj.year-2026.interface :as y2026]))
 
 (def year->solution-fns
   {2015 y2015/solution-fns
@@ -26,7 +27,8 @@
    2022 y2022/solution-fns
    2023 y2023/solution-fns
    2024 y2024/solution-fns
-   2025 y2025/solution-fns})
+   2025 y2025/solution-fns
+   2026 y2026/solution-fns})
 
 (def cli-options
   [["-i" "--input PATH" "Puzzle input file to use instead of default"]
