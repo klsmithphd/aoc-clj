@@ -26,9 +26,9 @@
   (testing "Correctly parses the input"
     (is (= d02-s01 (d02/parse d02-s01-raw)))))
 
-(deftest moves-test
+(deftest position-pairs-test
   (testing "Computes the pairwise moves"
-    (is (= d02-s01-moves (d02/moves d02-s01)))))
+    (is (= d02-s01-moves (d02/position-pairs d02-s01)))))
 
 (deftest move-distance-test
   (testing "Computes the distances between each pair of positions"
@@ -40,6 +40,11 @@
     (is (= 11 (d02/program-distance d02-s02)))
     (is (= 30 (d02/program-distance d02-s03)))
     (is (= 35 (d02/program-distance d02-s04)))))
+
+(deftest longest-moves-test
+  (testing "Returns the sequence of longest moves by rearranging the program"
+    (is (= [\r \r \r \b \b \y \y] (d02/longest-moves d02-s05)))
+    (is (= [\r \r \v \v \v \b \g] (d02/longest-moves d02-s06)))))
 
 (deftest longest-moves-distance-test
   (testing "Computes the maximum distance achievable via a program by rearranging moves"
@@ -56,4 +61,4 @@
 
 (deftest part2-test
   (testing "Reproduces the answer for day02, part2"
-    (is (= :not-implemented (d02/part2 day02-input)))))
+    (is (= 5683 (d02/part2 day02-input)))))
