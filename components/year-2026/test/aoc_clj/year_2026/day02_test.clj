@@ -11,6 +11,11 @@
 (def d02-s03 "vbgyor")
 (def d02-s04 "vvvvvv")
 
+(def d02-s05 "rybryb")
+(def d02-s06 "vrvbvg")
+(def d02-s07 "groovyyoyo")
+(def d02-s08 "roygbvroygbvroygbv")
+
 (def d02-s01-moves [[\r \o]
                     [\o \b]
                     [\b \b]
@@ -35,6 +40,13 @@
     (is (= 11 (d02/program-distance d02-s02)))
     (is (= 30 (d02/program-distance d02-s03)))
     (is (= 35 (d02/program-distance d02-s04)))))
+
+(deftest longest-moves-distance-test
+  (testing "Computes the maximum distance achievable via a program by rearranging moves"
+    (is (= 32 (d02/longest-moves-distance d02-s05)))
+    (is (= 33 (d02/longest-moves-distance d02-s06)))
+    (is (= 55 (d02/longest-moves-distance d02-s07)))
+    (is (= 103 (d02/longest-moves-distance d02-s08)))))
 
 (def day02-input (u/parse-puzzle-input d02/parse 2026 2))
 
